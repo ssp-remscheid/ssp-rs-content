@@ -86,10 +86,14 @@ url  = "https://www.instagram.com/ssprs.de/"
 [[params.social_links]]
 name = "Youtube"
 icon = "bi-youtube"
-url  = "https://www.youtube.com/@lek-nrw7152"
+url  = "https://www.youtube.com/@StadtschulpflegschaftRem-yp4tx"
 
 
 [menu]
+  [[menu.main]]
+    name = "Aktuelles"
+    url = "/aktuelles"
+    weight = 1
   [[menu.main]]
     name = "Über uns"
     url = "/ueber-uns"
@@ -107,7 +111,7 @@ url  = "https://www.youtube.com/@lek-nrw7152"
   [[menu.main]]
     name = "Veroeffentlichungen"
     url = "/veroeffentlichungen"
-    weight = 1
+    weight = 2
   #[[menu.main]]
   #  name = "Offene Briefe"
   #  url = "/veroeffentlichungen/offene-briefe"

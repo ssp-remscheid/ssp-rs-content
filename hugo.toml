@@ -136,6 +136,14 @@ url  = "https://www.youtube.com/@StadtschulpflegschaftRem-yp4tx"
     url = "/veroeffentlichungen/pressemeldungen"
     parent = "Veroeffentlichungen"
     weight = 2    
+  [[menu.main]]
+    name = "Startseite"
+    url = "/"
+    weight = 3
+  [[menu.main]]
+    name = "Kontakt"
+    url = "mailto:vorstand@ssp-rs.de"
+    weight = 3    
 
   #[[menu.main]]
   #  name = "Links"

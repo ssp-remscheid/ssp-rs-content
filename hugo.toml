@@ -1,5 +1,5 @@
-baseURL = 'https://example.org/'
-locale = 'en-US'
+baseURL = 'https://ssp-rs.de/'
+locale = 'de-DE'
 title = 'Stadtschulpflegschaft Remscheid'
 theme = 'ssp-rs.de'
 [menus]

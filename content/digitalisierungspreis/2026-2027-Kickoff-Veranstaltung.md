@@ -1,5 +1,5 @@
 ---
-title: '2026/2027 Kickoff-Veranstaltung'
+title: '2026/2027 Digitalisierungspreis: Kickoff-Veranstaltung'
 date: 2026-12-02
 ort: Remscheid, Gründerschiede
 draft: false

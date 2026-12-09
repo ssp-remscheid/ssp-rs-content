@@ -4,6 +4,11 @@ date: 2026-12-02
 ort: Remscheid, Gründerschiede
 draft: false
 toc: true
+tags:
+  - Digitalisierungspreis
+  - Rotarier
+  - Rotary
+  - Kickoff-Veranstaltung
 ---
 
 Der Digitalisierungspreis der Remscheider Schulen startet 2026/2027 in seine vierte Runde und fördert innovative Konzepte zur nachhaltigen Integration digitaler Bildung in Schulen. Im Mittelpunkt steht die digitale pädagogische Strategie der Schulen als wichtigstes Bewertungskriterium.
